@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Feliz Día de la Novia</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+      <h1>Feliz Día de la Novia</h1>
+      <p>Eres mi persona favorita. Gracias por estar en mi vida.</p>
+      <button onclick="mostrarSorpresa()">Haz clic para ver una sorpresa</button>
+      <div id="sorpresa" class="hidden"> Te amo con todo mi corazón </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span class="cerrar" onclick="cerrarModal()">&times;</span>
+      <img src="pame y yo.png" alt="Collage romántico" />
+    </div>
+  </div>
+
+  <canvas id="corazones"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
